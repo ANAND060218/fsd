@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>📦 Inventory Manager</h1>
+        <form id="inventoryForm">
+            <input type="text" id="itemName" placeholder="Item Name" required>
+            <input type="number" id="quantity" placeholder="Quantity" min="1" required>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option>Electronics</option>
+                <option>Furniture</option>
+                <option>Stationery</option>
+                <option>Tools</option>
+                <option>Supplies</option>
+                <option>Equipment</option>
+            </select>
+            <input type="date" id="addedDate" required>
+            <button type="submit">Add Item</button>
+        </form>
+        <h2>📋 Inventory List</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Item</th>
+                    <th>Qty</th>
+                    <th>Category</th>
+                    <th>Added Date</th>
+                </tr>
+            </thead>
+            <tbody id="inventoryTable"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>🎓 Feedback</h1>
+        <form id="feedbackForm">
+            <input type="text" id="userName" placeholder="Your Name" required>
+            <select id="department" required>
+                <option value="">Select Department</option>
+                <option>Computer Science</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+                <option>Administration</option>
+                <option>Library</option>
+                <option>Cafeteria</option>
+            </select>
+            <select id="rating" required>
+                <option value="">Select Rating</option>
+                <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+                <option value="4">⭐⭐⭐⭐ Good</option>
+                <option value="3">⭐⭐⭐ Average</option>
+                <option value="2">⭐⭐ Poor</option>
+                <option value="1">⭐ Very Poor</option>
+            </select>
+            <textarea id="comments" placeholder="Your comments..." rows="3" required></textarea>
+            <button type="submit">Submit Feedback</button>
+        </form>
+        <h2>📋 Feedback Entries</h2>
+        <div id="feedbackList" class="feedback-list"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

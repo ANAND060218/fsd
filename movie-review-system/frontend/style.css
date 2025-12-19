@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #fff;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    color: #e50914;
+}
+
+h2 {
+    margin: 30px 0 15px;
+    color: #e50914;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 25px;
+    border-radius: 15px;
+    display: grid;
+    gap: 15px;
+    backdrop-filter: blur(10px);
+}
+
+input,
+select,
+textarea,
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: inherit;
+}
+
+input,
+select,
+textarea {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    background: linear-gradient(135deg, #e50914, #b20710);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(229, 9, 20, 0.4);
+}
+
+.reviews-list {
+    display: grid;
+    gap: 15px;
+}
+
+.review-card {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.review-card .header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.review-card .movie {
+    color: #e50914;
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.review-card .user {
+    color: #666;
+}
+
+.review-card .stars {
+    color: #ffd700;
+}
+
+.review-card .text {
+    color: #555;
+    line-height: 1.6;
+    padding: 10px;
+    background: #f5f5f5;
+    border-radius: 8px;
+    border-left: 4px solid #e50914;
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>📝 Todo List</h1>
+
+    <form id="todoForm">
+        <input type="text" placeholder="Task Description" id="title" required />
+
+        <input type="number" placeholder="Task Number" id="taskNumber" required />
+
+        <input type="date" id="taskDate" required />
+
+        <select id="category" required>
+            <option value="">Select Category</option>
+            <option>Work</option>
+            <option>Personal</option>
+            <option>Study</option>
+            <option>Other</option>
+        </select>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h2>Task Details</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Description</th>
+                <th>Number</th>
+                <th>Date</th>
+                <th>Category</th>
+            </tr>
+        </thead>
+        <tbody id="taskTable"></tbody>
+    </table>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

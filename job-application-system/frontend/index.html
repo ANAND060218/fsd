@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>💼 Job Application</h1>
+        <form id="applicationForm">
+            <input type="text" id="applicantName" placeholder="Full Name" required>
+            <input type="email" id="email" placeholder="Email Address" required>
+            <select id="jobRole" required>
+                <option value="">Select Job Role</option>
+                <option>Software Developer</option>
+                <option>Frontend Developer</option>
+                <option>Backend Developer</option>
+                <option>Full Stack Developer</option>
+                <option>Data Analyst</option>
+                <option>UI/UX Designer</option>
+                <option>Project Manager</option>
+                <option>DevOps Engineer</option>
+            </select>
+            <input type="number" id="experience" placeholder="Experience (Years)" min="0" max="30" required>
+            <button type="submit">Submit Application</button>
+        </form>
+        <h2>📋 Submitted Applications</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Role</th>
+                    <th>Experience</th>
+                </tr>
+            </thead>
+            <tbody id="applicationsTable"></tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
