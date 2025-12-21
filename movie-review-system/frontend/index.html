@@ -2,41 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Movie Reviews</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Reviews - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🎬 Movie Reviews</h1>
-        <form id="reviewForm">
-            <input type="text" id="userName" placeholder="Your Name" required>
-            <select id="movieName" required>
-                <option value="">Select Movie</option>
-                <option>Inception</option>
-                <option>The Dark Knight</option>
-                <option>Interstellar</option>
-                <option>Avengers: Endgame</option>
-                <option>The Matrix</option>
-                <option>Pulp Fiction</option>
-            </select>
-            <select id="rating" required>
-                <option value="">Select Rating</option>
-                <option value="5">⭐⭐⭐⭐⭐ (5)</option>
-                <option value="4">⭐⭐⭐⭐ (4)</option>
-                <option value="3">⭐⭐⭐ (3)</option>
-                <option value="2">⭐⭐ (2)</option>
-                <option value="1">⭐ (1)</option>
-            </select>
-            <textarea id="review" placeholder="Write your review..." rows="3" required></textarea>
-            <button type="submit">Submit Review</button>
-        </form>
-        <h2>📋 All Reviews</h2>
-        <div id="reviewsList" class="reviews-list"></div>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

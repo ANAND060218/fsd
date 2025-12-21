@@ -2,47 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Food Order</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Food Order - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🍔 Food Order</h1>
-        <form id="orderForm">
-            <input type="text" id="customerName" placeholder="Customer Name" required>
-            <select id="foodItem" required>
-                <option value="">Select Food Item</option>
-            </select>
-            <input type="number" id="quantity" placeholder="Quantity" min="1" value="1" required>
-            <div class="price-display">
-                <span>Price: $<span id="unitPrice">0.00</span></span>
-                <span>×</span>
-                <span id="qtyDisplay">1</span>
-                <span>=</span>
-                <strong>$<span id="totalPrice">0.00</span></strong>
-            </div>
-            <button type="submit">Place Order</button>
-        </form>
-        <h2>📋 Order Summary</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Customer</th>
-                    <th>Item</th>
-                    <th>Qty</th>
-                    <th>Price</th>
-                    <th>Total</th>
-                </tr>
-            </thead>
-            <tbody id="ordersTable"></tbody>
-        </table>
-        <div class="grand-total">Grand Total: $<span id="grandTotal">0.00</span></div>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

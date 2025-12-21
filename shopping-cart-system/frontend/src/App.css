@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #00c853 0%, #00bfa5 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #fff;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    margin-bottom: 15px;
+}
+
+.add-to-cart-section {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+    backdrop-filter: blur(10px);
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+input,
+select,
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input,
+select {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+}
+
+.price-display {
+    grid-column: 1 / -1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+    font-size: 1.1rem;
+    padding: 10px;
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+.price-display strong {
+    color: #ffd700;
+    font-size: 1.3rem;
+}
+
+button {
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    grid-column: 1 / -1;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+.cart-section {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.cart-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.clear-btn {
+    background: linear-gradient(135deg, #ff5252, #d50000);
+    padding: 10px 20px;
+    grid-column: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+th,
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+th {
+    background: rgba(0, 200, 83, 0.8);
+    font-weight: 600;
+}
+
+.remove-btn {
+    background: #ff5252;
+    padding: 6px 12px;
+    font-size: 0.85rem;
+    grid-column: auto;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    margin-top: 20px;
+    font-size: 1.5rem;
+}
+
+.cart-total span:last-child {
+    color: #ffd700;
+    font-weight: bold;
+}

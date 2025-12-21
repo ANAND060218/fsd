@@ -2,39 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product Manager</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Product Manager - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>📦 Product Manager</h1>
-
-        <form id="productForm">
-            <input type="text" id="name" placeholder="Product Name" required>
-
-            <input type="number" id="price" placeholder="Price ($)" step="0.01" min="0" required>
-
-            <select id="category" required>
-                <option value="">Select Category</option>
-                <option value="Electronics">Electronics</option>
-                <option value="Clothing">Clothing</option>
-                <option value="Food">Food</option>
-                <option value="Books">Books</option>
-                <option value="Home">Home & Garden</option>
-                <option value="Sports">Sports</option>
-            </select>
-
-            <button type="submit">Add Product</button>
-        </form>
-
-        <h2>📋 Product List</h2>
-        <div class="products-grid" id="productsGrid"></div>
-    </div>
-
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

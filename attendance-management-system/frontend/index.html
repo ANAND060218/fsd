@@ -2,41 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Attendance Portal</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Attendance Portal - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>📊 Attendance Portal</h1>
-        <form id="attendanceForm">
-            <input type="text" id="studentName" placeholder="Student Name" required>
-            <input type="text" id="rollNumber" placeholder="Roll Number" required>
-            <input type="date" id="date" required>
-            <select id="status" required>
-                <option value="">Select Status</option>
-                <option value="Present">✅ Present</option>
-                <option value="Absent">❌ Absent</option>
-                <option value="Late">⏰ Late</option>
-            </select>
-            <button type="submit">Mark Attendance</button>
-        </form>
-        <h2>📋 Attendance Records</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Date</th>
-                    <th>Roll No</th>
-                    <th>Name</th>
-                    <th>Status</th>
-                </tr>
-            </thead>
-            <tbody id="attendanceTable"></tbody>
-        </table>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

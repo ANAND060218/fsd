@@ -2,59 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ticket Booking</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ticket Booking - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🎬 Ticket Booking</h1>
-
-        <form id="bookingForm">
-            <input type="text" id="userName" placeholder="Your Name" required>
-
-            <select id="movieName" required>
-                <option value="">Select Movie/Event</option>
-                <option value="Avengers: Endgame">Avengers: Endgame</option>
-                <option value="Inception">Inception</option>
-                <option value="The Dark Knight">The Dark Knight</option>
-                <option value="Interstellar">Interstellar</option>
-                <option value="Concert: Live Music">Concert: Live Music</option>
-            </select>
-
-            <select id="seatType" required>
-                <option value="">Select Seat Type</option>
-                <option value="Regular">Regular - $10</option>
-                <option value="Premium">Premium - $20</option>
-                <option value="VIP">VIP - $35</option>
-            </select>
-
-            <input type="date" id="showDate" required>
-
-            <input type="number" id="numTickets" placeholder="Number of Tickets" min="1" max="10" required>
-
-            <button type="submit">Book Tickets</button>
-        </form>
-
-        <h2>📋 Booked Tickets</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Name</th>
-                    <th>Movie/Event</th>
-                    <th>Seat Type</th>
-                    <th>Show Date</th>
-                    <th>Tickets</th>
-                </tr>
-            </thead>
-            <tbody id="bookingsTable"></tbody>
-        </table>
-    </div>
-
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

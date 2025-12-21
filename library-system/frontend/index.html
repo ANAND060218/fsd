@@ -2,38 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Library Book Issue</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Library Book Issue - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>📚 Library Book Issue</h1>
-        <form id="issueForm">
-            <input type="text" id="studentName" placeholder="Student Name" required>
-            <input type="text" id="bookName" placeholder="Book Name" required>
-            <div class="date-group"><label>Issue Date</label><input type="date" id="issueDate" required></div>
-            <div class="date-group"><label>Return Date</label><input type="date" id="returnDate" required></div>
-            <button type="submit">Issue Book</button>
-        </form>
-        <h2>📋 Issued Books</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Student</th>
-                    <th>Book</th>
-                    <th>Issue Date</th>
-                    <th>Return Date</th>
-                    <th>Days</th>
-                </tr>
-            </thead>
-            <tbody id="booksTable"></tbody>
-        </table>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

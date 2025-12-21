@@ -1,0 +1,132 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #673ab7 0%, #512da8 100%);
+    min-height: 100vh;
+    padding: 20px;
+    color: #fff;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2.5rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+h2 {
+    margin: 30px 0 15px;
+    color: #d1c4e9;
+}
+
+form {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 25px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.rating-group {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.rating-group label {
+    font-size: 0.9rem;
+    opacity: 0.9;
+}
+
+input,
+select,
+textarea,
+button {
+    padding: 12px 15px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+input,
+select,
+textarea {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+}
+
+textarea {
+    resize: vertical;
+    font-family: inherit;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(209, 196, 233, 0.5);
+}
+
+button {
+    background: linear-gradient(135deg, #ff9800, #f57c00);
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(255, 152, 0, 0.4);
+}
+
+.feedback-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.feedback-card {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 15px;
+    backdrop-filter: blur(10px);
+}
+
+.feedback-card .header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.feedback-card .name {
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+.feedback-card .stars {
+    font-size: 1rem;
+}
+
+.feedback-card .comments {
+    opacity: 0.9;
+    line-height: 1.5;
+}
+
+.empty-state {
+    text-align: center;
+    opacity: 0.7;
+    padding: 30px;
+}

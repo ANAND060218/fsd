@@ -2,25 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact List</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Management - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>📇 Contact List</h1>
-        <form id="contactForm">
-            <input type="text" id="name" placeholder="Full Name" required>
-            <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
-            <input type="email" id="email" placeholder="Email Address" required>
-            <button type="submit">Add Contact</button>
-        </form>
-        <h2>📋 Saved Contacts</h2>
-        <div id="contactsList" class="contacts-grid"></div>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

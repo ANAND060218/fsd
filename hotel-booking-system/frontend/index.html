@@ -2,44 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hotel Booking</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hotel Booking - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🏨 Hotel Booking</h1>
-        <form id="bookingForm">
-            <input type="text" id="guestName" placeholder="Guest Name" required>
-            <select id="roomType" required>
-                <option value="">Select Room Type</option>
-                <option value="Single">Single - $80/night</option>
-                <option value="Double">Double - $120/night</option>
-                <option value="Deluxe">Deluxe - $200/night</option>
-                <option value="Suite">Suite - $350/night</option>
-            </select>
-            <div class="date-group"><label>Check-in</label><input type="date" id="checkIn" required></div>
-            <div class="date-group"><label>Check-out</label><input type="date" id="checkOut" required></div>
-            <button type="submit">Book Room</button>
-        </form>
-        <h2>📋 Booking Summary</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Guest</th>
-                    <th>Room</th>
-                    <th>Check-in</th>
-                    <th>Check-out</th>
-                    <th>Nights</th>
-                </tr>
-            </thead>
-            <tbody id="bookingsTable"></tbody>
-        </table>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

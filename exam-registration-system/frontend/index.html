@@ -2,45 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Exam Registration</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exam Registration - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>📝 Exam Registration</h1>
-        <form id="registrationForm">
-            <input type="text" id="studentName" placeholder="Student Name" required>
-            <input type="text" id="rollNumber" placeholder="Roll Number" required>
-            <select id="subject" required>
-                <option value="">Select Subject</option>
-                <option>Mathematics</option>
-                <option>Physics</option>
-                <option>Chemistry</option>
-                <option>Computer Science</option>
-                <option>English</option>
-                <option>Biology</option>
-            </select>
-            <input type="date" id="examDate" required>
-            <button type="submit">Register</button>
-        </form>
-        <div id="errorMsg" class="error-msg"></div>
-        <h2>📋 Registered Candidates</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Roll No</th>
-                    <th>Name</th>
-                    <th>Subject</th>
-                    <th>Exam Date</th>
-                </tr>
-            </thead>
-            <tbody id="registrationsTable"></tbody>
-        </table>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

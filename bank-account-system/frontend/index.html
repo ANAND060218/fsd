@@ -2,41 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bank Portal</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bank Portal - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🏦 Bank Portal</h1>
-        <form id="transactionForm">
-            <input type="text" id="accountHolder" placeholder="Account Holder Name" required>
-            <input type="text" id="accountNumber" placeholder="Account Number" required>
-            <select id="transactionType" required>
-                <option value="">Select Transaction Type</option>
-                <option value="Deposit">💵 Deposit</option>
-                <option value="Withdraw">💳 Withdraw</option>
-            </select>
-            <input type="number" id="amount" placeholder="Amount ($)" step="0.01" min="0.01" required>
-            <button type="submit">Process Transaction</button>
-        </form>
-        <h2>📋 Transaction History</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Account Holder</th>
-                    <th>Account #</th>
-                    <th>Type</th>
-                    <th>Amount</th>
-                </tr>
-            </thead>
-            <tbody id="transactionsTable"></tbody>
-        </table>
-    </div>
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

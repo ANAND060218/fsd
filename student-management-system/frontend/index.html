@@ -2,53 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Portal</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🎓 Student Portal</h1>
-
-        <form id="studentForm">
-            <input type="text" id="name" placeholder="Student Name" required>
-
-            <input type="number" id="rollNumber" placeholder="Roll Number" min="1" required>
-
-            <select id="department" required>
-                <option value="">Select Department</option>
-                <option value="Computer Science">Computer Science</option>
-                <option value="Electronics">Electronics</option>
-                <option value="Mechanical">Mechanical</option>
-                <option value="Civil">Civil</option>
-                <option value="Electrical">Electrical</option>
-                <option value="Chemical">Chemical</option>
-            </select>
-
-            <input type="date" id="admissionDate" required>
-
-            <button type="submit">Add Student</button>
-        </form>
-
-        <div id="errorMsg" class="error-msg"></div>
-
-        <h2>📋 Student Records</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>Roll No.</th>
-                    <th>Name</th>
-                    <th>Department</th>
-                    <th>Admission Date</th>
-                </tr>
-            </thead>
-            <tbody id="studentsTable"></tbody>
-        </table>
-    </div>
-
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>

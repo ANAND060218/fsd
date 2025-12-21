@@ -2,52 +2,14 @@
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Event Registration</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Registration - React</title>
 </head>
 
 <body>
-    <div class="container">
-        <h1>🎉 Event Registration</h1>
-
-        <form id="registrationForm">
-            <input type="text" id="name" placeholder="Participant Name" required>
-
-            <select id="eventName" required>
-                <option value="">Select Event</option>
-                <option value="Tech Conference 2024">Tech Conference 2024</option>
-                <option value="Hackathon Winter">Hackathon Winter</option>
-                <option value="AI/ML Workshop">AI/ML Workshop</option>
-                <option value="Startup Summit">Startup Summit</option>
-                <option value="Design Sprint">Design Sprint</option>
-                <option value="Cloud Computing Bootcamp">Cloud Computing Bootcamp</option>
-            </select>
-
-            <input type="email" id="email" placeholder="Email Address" required>
-
-            <input type="tel" id="phone" placeholder="Phone Number" pattern="[0-9]{10}" required>
-
-            <button type="submit">Register</button>
-        </form>
-
-        <h2>📋 Registered Participants</h2>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Name</th>
-                    <th>Event</th>
-                    <th>Email</th>
-                    <th>Phone</th>
-                </tr>
-            </thead>
-            <tbody id="participantsTable"></tbody>
-        </table>
-    </div>
-
-    <script src="script.js"></script>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
 </body>
 
 </html>
