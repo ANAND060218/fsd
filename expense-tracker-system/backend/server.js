@@ -18,6 +18,7 @@ db.run(`CREATE TABLE IF NOT EXISTS expenses (
   created_at DATETIME DEFAULT CURRENT_TIMESTAMP
 )`);
 
+// CREATE
 app.post("/api/expenses", (req, res) => {
     const { expenseName, amount, expenseType, date } = req.body;
     db.run(`INSERT INTO expenses (expense_name, amount, expense_type, date) VALUES (?, ?, ?, ?)`,
@@ -27,10 +28,50 @@ app.post("/api/expenses", (req, res) => {
         });
 });
 
+// READ with filters
 app.get("/api/expenses", (req, res) => {
-    db.all("SELECT * FROM expenses ORDER BY date DESC", [], (err, rows) => {
+    const { type, startDate, endDate, search } = req.query;
+    let sql = "SELECT * FROM expenses WHERE 1=1";
+    const params = [];
+
+    if (type) { sql += " AND expense_type = ?"; params.push(type); }
+    if (startDate) { sql += " AND date >= ?"; params.push(startDate); }
+    if (endDate) { sql += " AND date <= ?"; params.push(endDate); }
+    if (search) { sql += " AND expense_name LIKE ?"; params.push(`%${search}%`); }
+
+    sql += " ORDER BY date DESC";
+
+    db.all(sql, params, (err, rows) => {
         if (err) res.status(500).json({ error: err.message });
         else res.json(rows);
+    });
+});
+
+// GET stats/summary
+app.get("/api/expenses/stats", (req, res) => {
+    db.all(`SELECT expense_type, SUM(amount) as total, COUNT(*) as count FROM expenses GROUP BY expense_type`, [], (err, rows) => {
+        if (err) res.status(500).json({ error: err.message });
+        else res.json(rows);
+    });
+});
+
+// UPDATE
+app.put("/api/expenses/:id", (req, res) => {
+    const { expenseName, amount, expenseType, date } = req.body;
+    db.run(`UPDATE expenses SET expense_name = ?, amount = ?, expense_type = ?, date = ? WHERE id = ?`,
+        [expenseName, amount, expenseType, date, req.params.id], function (err) {
+            if (err) res.status(500).json({ error: err.message });
+            else if (this.changes === 0) res.status(404).json({ error: "Expense not found" });
+            else res.json({ id: parseInt(req.params.id), expenseName, amount, expenseType, date });
+        });
+});
+
+// DELETE
+app.delete("/api/expenses/:id", (req, res) => {
+    db.run("DELETE FROM expenses WHERE id = ?", [req.params.id], function (err) {
+        if (err) res.status(500).json({ error: err.message });
+        else if (this.changes === 0) res.status(404).json({ error: "Expense not found" });
+        else res.json({ message: "Expense deleted" });
     });
 });
 

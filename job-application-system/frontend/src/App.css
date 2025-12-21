@@ -6,96 +6,181 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #00bcd4 0%, #0097a7 100%);
+    background: linear-gradient(135deg, #1a237e 0%, #283593 100%);
     min-height: 100vh;
     padding: 20px;
     color: #fff;
 }
 
 .container {
-    max-width: 1000px;
+    max-width: 1100px;
     margin: 0 auto;
 }
 
 h1 {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 20px;
     font-size: 2.5rem;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
 }
 
 h2 {
-    margin: 30px 0 15px;
-    color: #b2ebf2;
+    margin: 20px 0 15px;
 }
 
 form {
-    background: rgba(255, 255, 255, 0.15);
-    padding: 25px;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
     border-radius: 15px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
     backdrop-filter: blur(10px);
 }
 
 input,
 select,
+textarea,
 button {
-    padding: 12px 15px;
+    padding: 12px;
     border: none;
     border-radius: 8px;
     font-size: 1rem;
 }
 
 input,
-select {
+select,
+textarea {
     background: rgba(255, 255, 255, 0.95);
     color: #333;
 }
 
-input:focus,
-select:focus {
-    outline: none;
-    box-shadow: 0 0 0 3px rgba(178, 235, 242, 0.5);
+textarea {
+    grid-column: 1 / -1;
+    min-height: 60px;
+    resize: vertical;
 }
 
 button {
-    background: linear-gradient(135deg, #4caf50, #388e3c);
+    background: linear-gradient(135deg, #3f51b5, #1a237e);
     color: white;
     cursor: pointer;
     font-weight: bold;
+}
+
+.btn-group {
     grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
 }
 
-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 20px rgba(76, 175, 80, 0.4);
+.btn-group button {
+    flex: 1;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
+.cancel-btn {
+    background: #9e9e9e;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+    flex: 1;
+    min-width: 150px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 15px;
+}
+
+.card {
     background: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-    overflow: hidden;
+    border-radius: 12px;
+    padding: 15px;
+    backdrop-filter: blur(10px);
 }
 
-th,
-td {
-    padding: 12px;
-    text-align: center;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
 }
 
-th {
-    background: rgba(0, 188, 212, 0.8);
-    font-weight: 600;
+.card h3 {
+    font-size: 1.2rem;
 }
 
-.role-badge {
-    background: rgba(76, 175, 80, 0.3);
+.status-badge {
     padding: 4px 10px;
     border-radius: 15px;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.card p {
+    margin: 5px 0;
+    font-size: 0.95rem;
+}
+
+.status-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin: 10px 0;
+}
+
+.status-btn {
+    padding: 5px 8px;
+    font-size: 0.75rem;
+    opacity: 0.7;
+}
+
+.status-btn:disabled {
+    opacity: 1;
+    cursor: default;
+}
+
+.status-btn.pending {
+    background: #ffc107;
+    color: #333;
+}
+
+.status-btn.shortlisted {
+    background: #2196f3;
+}
+
+.status-btn.interviewed {
+    background: #9c27b0;
+}
+
+.status-btn.hired {
+    background: #4caf50;
+}
+
+.status-btn.rejected {
+    background: #f44336;
+}
+
+.card-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.edit-btn {
+    background: #2196f3;
+    flex: 1;
+}
+
+.delete-btn {
+    background: #f44336;
+    flex: 1;
 }

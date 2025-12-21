@@ -6,7 +6,7 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #e91e63 0%, #c2185b 100%);
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
     min-height: 100vh;
     padding: 20px;
     color: #fff;
@@ -17,79 +17,152 @@ body {
     margin: 0 auto;
 }
 
-h1 {
+h1,
+h2,
+h3 {
     text-align: center;
-    margin-bottom: 30px;
-    font-size: 2.5rem;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
 }
 
-h2 {
-    margin: 30px 0 15px;
-    color: #f8bbd9;
+.tabs {
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 20px;
 }
 
-form {
-    background: rgba(255, 255, 255, 0.15);
-    padding: 25px;
-    border-radius: 15px;
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    backdrop-filter: blur(10px);
-}
-
-input,
-select,
-button {
-    padding: 12px 15px;
+.tabs button {
+    padding: 12px 25px;
+    background: rgba(255, 255, 255, 0.1);
     border: none;
     border-radius: 8px;
-    font-size: 1rem;
-}
-
-input,
-select {
-    background: rgba(255, 255, 255, 0.95);
-    color: #333;
-}
-
-button {
-    background: linear-gradient(135deg, #ffd700, #ff8c00);
-    color: #333;
+    color: white;
     cursor: pointer;
-    font-weight: bold;
-    grid-column: 1 / -1;
 }
 
-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 20px rgba(255, 215, 0, 0.4);
+.tabs button.active {
+    background: #e94560;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 10px;
-    overflow: hidden;
-}
-
-th,
-td {
-    padding: 12px;
+.date-picker {
     text-align: center;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    margin-bottom: 20px;
 }
 
-th {
-    background: rgba(233, 30, 99, 0.8);
-    font-weight: 600;
+.date-picker input {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
 }
 
-.seat-badge {
-    background: rgba(255, 215, 0, 0.3);
+.movies-section {
+    display: grid;
+    gap: 15px;
+}
+
+.movie-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.movie-card h3 {
+    text-align: left;
+    color: #e94560;
+}
+
+.movie-card p {
+    margin: 5px 0;
+    color: #aaa;
+}
+
+.shows {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}
+
+.shows button {
+    padding: 8px 15px;
+    background: rgba(255, 255, 255, 0.1);
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.shows button.selected {
+    background: #e94560;
+}
+
+.booking-form {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.booking-form input,
+.booking-form select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+}
+
+.booking-form button {
+    padding: 15px;
+    background: #e94560;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.bookings-list {
+    display: grid;
+    gap: 15px;
+}
+
+.booking-card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.booking-card h3 {
+    text-align: left;
+}
+
+.booking-card p {
+    margin: 5px 0;
+}
+
+.status {
     padding: 4px 10px;
-    border-radius: 15px;
-    font-size: 0.85rem;
+    border-radius: 10px;
+    font-size: 0.8rem;
+}
+
+.status.confirmed {
+    background: #4caf50;
+}
+
+.status.cancelled {
+    background: #f44336;
+}
+
+.booking-card button {
+    margin-top: 10px;
+    padding: 8px 15px;
+    background: #f44336;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
 }

@@ -6,44 +6,68 @@
 
 body {
     font-family: 'Segoe UI', sans-serif;
-    background: linear-gradient(135deg, #1a1a2e 0%, #0f0f23 100%);
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
     min-height: 100vh;
     padding: 20px;
     color: #fff;
 }
 
 .container {
-    max-width: 900px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
 h1 {
     text-align: center;
-    margin-bottom: 30px;
+    margin-bottom: 15px;
     font-size: 2.5rem;
-    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 h2 {
-    margin: 30px 0 15px;
-    color: #ffd700;
+    margin: 20px 0 15px;
+}
+
+.top-movies {
+    background: rgba(255, 193, 7, 0.1);
+    border: 1px solid rgba(255, 193, 7, 0.3);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.top-movies h3 {
+    margin-bottom: 10px;
+    color: #ffc107;
+}
+
+.top-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.top-item {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 0.9rem;
 }
 
 form {
-    background: rgba(255, 255, 255, 0.1);
-    padding: 25px;
+    background: rgba(255, 255, 255, 0.05);
+    padding: 20px;
     border-radius: 15px;
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-    gap: 15px;
-    backdrop-filter: blur(10px);
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 input,
 select,
 textarea,
 button {
-    padding: 12px 15px;
+    padding: 12px;
     border: none;
     border-radius: 8px;
     font-size: 1rem;
@@ -52,61 +76,146 @@ button {
 input,
 select,
 textarea {
-    background: rgba(255, 255, 255, 0.95);
+    background: rgba(255, 255, 255, 0.9);
     color: #333;
 }
 
 textarea {
     grid-column: 1 / -1;
+    min-height: 80px;
     resize: vertical;
-    font-family: inherit;
+}
+
+.rating-input {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.rating-input span {
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+.rating-input span.filled {
+    background: #ffc107;
+    color: #333;
 }
 
 button {
-    background: linear-gradient(135deg, #e50914, #b20710);
+    background: linear-gradient(135deg, #e94560, #c81d4e);
     color: white;
     cursor: pointer;
     font-weight: bold;
+}
+
+.btn-group {
     grid-column: 1 / -1;
-}
-
-button:hover {
-    transform: translateY(-2px);
-    box-shadow: 0 5px 20px rgba(229, 9, 20, 0.4);
-}
-
-.reviews-list {
     display: flex;
-    flex-direction: column;
+    gap: 10px;
+}
+
+.btn-group button {
+    flex: 1;
+}
+
+.cancel-btn {
+    background: #9e9e9e;
+}
+
+.filters {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+    flex-wrap: wrap;
+}
+
+.filters input,
+.filters select {
+    flex: 1;
+    min-width: 140px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 15px;
 }
 
-.review-card {
-    background: rgba(255, 255, 255, 0.1);
-    padding: 20px;
-    border-radius: 15px;
-    backdrop-filter: blur(10px);
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 12px;
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
 }
 
-.review-card .header {
+.card-header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 10px;
+    margin-bottom: 8px;
 }
 
-.review-card .movie {
-    font-weight: bold;
+.card h3 {
     font-size: 1.1rem;
-    color: #ffd700;
+    color: #e94560;
 }
 
-.review-card .user {
+.rating {
+    background: #ffc107;
+    color: #333;
+    padding: 4px 10px;
+    border-radius: 10px;
+    font-weight: bold;
+}
+
+.genre-badge {
+    display: inline-block;
+    background: rgba(233, 69, 96, 0.3);
+    padding: 2px 10px;
+    border-radius: 10px;
+    font-size: 0.8rem;
+    margin-bottom: 8px;
+}
+
+.review-text {
+    font-size: 0.95rem;
+    line-height: 1.4;
+    margin-bottom: 8px;
+    color: #ccc;
+}
+
+.reviewer {
+    font-style: italic;
+    color: #888;
     font-size: 0.9rem;
-    opacity: 0.8;
     margin-bottom: 10px;
 }
 
-.review-card .review {
-    line-height: 1.5;
+.card-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+    flex: 1;
+    padding: 8px;
+}
+
+.edit-btn {
+    background: #2196f3;
+}
+
+.delete-btn {
+    background: #f44336;
 }
